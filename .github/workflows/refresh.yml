@@ -4,7 +4,7 @@ name: Refresh data and deploy
 # and deploys the site to GitHub Pages. No commits are made, so history stays clean.
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "17 */2 * * *"   # раз в 2 часа (с 09.12.2026; было каждые 10 минут)
   push:
     branches: [main]
   workflow_dispatch:
