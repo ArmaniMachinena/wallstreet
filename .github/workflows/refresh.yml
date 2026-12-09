@@ -1,10 +1,9 @@
 name: Refresh data and deploy
 
 # Rebuilds the data files (news, radar, people, events, curve, credit)
-# and deploys the site to GitHub Pages. No commits are made, so history stays clean.
+# and deploys the site to GitHub Pages. Automatic schedule switched off 09.12.2026 at the owner's request: runs only on push or by hand.
+# No commits are made, so history stays clean.
 on:
-  schedule:
-    - cron: "17 */2 * * *"   # раз в 2 часа (с 09.12.2026; было каждые 10 минут)
   push:
     branches: [main]
   workflow_dispatch:
